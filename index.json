@@ -616,6 +616,629 @@
      "seconds": 1582
     }
    ]
+  },
+  {
+   "id": "sayedsaid",
+   "name": "سيد سعيد",
+   "en": "Sayed Said",
+   "tracks": [
+    {
+     "file": "sayedsaid/a001.mp3",
+     "title": "تلاوة مقتطفة من سورة الإسراء",
+     "group": "المصحف المجود",
+     "bytes": 6274446,
+     "seconds": 392
+    },
+    {
+     "file": "sayedsaid/a002.mp3",
+     "title": "سورة القصص و النصر",
+     "group": "المصحف المجود",
+     "bytes": 9916961,
+     "seconds": 826
+    },
+    {
+     "file": "sayedsaid/a003.mp3",
+     "title": "سورة المائدة (1)",
+     "group": "المصحف المجود",
+     "bytes": 31756999,
+     "seconds": 1985
+    },
+    {
+     "file": "sayedsaid/a006.mp3",
+     "title": "سورة إبراهيم (1)",
+     "group": "المصحف المجود",
+     "bytes": 52509091,
+     "seconds": 3282
+    },
+    {
+     "file": "sayedsaid/a007.mp3",
+     "title": "سورة يوسف (1)",
+     "group": "المصحف المجود",
+     "bytes": 50945087,
+     "seconds": 3184
+    },
+    {
+     "file": "sayedsaid/a008.mp3",
+     "title": "سورة الأحزاب وقصار السور",
+     "group": "المصحف المجود",
+     "bytes": 23726855,
+     "seconds": 1977
+    },
+    {
+     "file": "sayedsaid/a009.mp3",
+     "title": "سورة البقرة (1)",
+     "group": "المصحف المجود",
+     "bytes": 54865963,
+     "seconds": 3429
+    },
+    {
+     "file": "sayedsaid/a010.mp3",
+     "title": "سورة إبراهيم (2)",
+     "group": "المصحف المجود",
+     "bytes": 29500438,
+     "seconds": 1844
+    },
+    {
+     "file": "sayedsaid/a012.mp3",
+     "title": "سورة يس قصار السور",
+     "group": "المصحف المجود",
+     "bytes": 22787701,
+     "seconds": 1899
+    },
+    {
+     "file": "sayedsaid/a013.mp3",
+     "title": "سورة يس",
+     "group": "المصحف المجود",
+     "bytes": 10158646,
+     "seconds": 846
+    },
+    {
+     "file": "sayedsaid/a014.mp3",
+     "title": "قصار السور (1)",
+     "group": "المصحف المجود",
+     "bytes": 12524399,
+     "seconds": 1044
+    },
+    {
+     "file": "sayedsaid/a015.mp3",
+     "title": "ما تيسر من سورة الأنبياء",
+     "group": "المصحف المجود",
+     "bytes": 19282590,
+     "seconds": 1205
+    },
+    {
+     "file": "sayedsaid/a016.mp3",
+     "title": "سورة الحاقة (1)",
+     "group": "المصحف المجود",
+     "bytes": 20056442,
+     "seconds": 1671
+    },
+    {
+     "file": "sayedsaid/a017.mp3",
+     "title": "سورة يوسف (2)",
+     "group": "المصحف المجود",
+     "bytes": 46707399,
+     "seconds": 2919
+    },
+    {
+     "file": "sayedsaid/a018.mp3",
+     "title": "ما تيسر من سورة طه",
+     "group": "المصحف المجود",
+     "bytes": 28017518,
+     "seconds": 1751
+    },
+    {
+     "file": "sayedsaid/a019.mp3",
+     "title": "سورة الإسراء",
+     "group": "المصحف المجود",
+     "bytes": 55805535,
+     "seconds": 3488
+    },
+    {
+     "file": "sayedsaid/a020.mp3",
+     "title": "سورة البقرة (2)",
+     "group": "المصحف المجود",
+     "bytes": 50219510,
+     "seconds": 3139
+    },
+    {
+     "file": "sayedsaid/a021.mp3",
+     "title": "سورة الزمر (1)",
+     "group": "المصحف المجود",
+     "bytes": 29905022,
+     "seconds": 1869
+    },
+    {
+     "file": "sayedsaid/a022.mp3",
+     "title": "سورة القصص (1)",
+     "group": "المصحف المجود",
+     "bytes": 18755543,
+     "seconds": 1172
+    },
+    {
+     "file": "sayedsaid/a023.mp3",
+     "title": "سورة المؤمنون (1)",
+     "group": "المصحف المجود",
+     "bytes": 10089683,
+     "seconds": 841
+    },
+    {
+     "file": "sayedsaid/a024.mp3",
+     "title": "سورة ق (1)",
+     "group": "المصحف المجود",
+     "bytes": 19721343,
+     "seconds": 1643
+    },
+    {
+     "file": "sayedsaid/a026.mp3",
+     "title": "تلاوة نادرة سورة الأحزاب",
+     "group": "المصحف المجود",
+     "bytes": 48724052,
+     "seconds": 3045
+    },
+    {
+     "file": "sayedsaid/a027.mp3",
+     "title": "آخر سورة البقرة",
+     "group": "المصحف المجود",
+     "bytes": 15753761,
+     "seconds": 1313
+    },
+    {
+     "file": "sayedsaid/a028.mp3",
+     "title": "سورة الحجرات و ق (1)",
+     "group": "المصحف المجود",
+     "bytes": 40843537,
+     "seconds": 3404
+    },
+    {
+     "file": "sayedsaid/a029.mp3",
+     "title": "قصار السور (2)",
+     "group": "المصحف المجود",
+     "bytes": 19894692,
+     "seconds": 1658
+    },
+    {
+     "file": "sayedsaid/a030.mp3",
+     "title": "سورة آل عمران (1)",
+     "group": "المصحف المجود",
+     "bytes": 36065950,
+     "seconds": 3005
+    },
+    {
+     "file": "sayedsaid/a031.mp3",
+     "title": "سورة الأحزاب",
+     "group": "المصحف المجود",
+     "bytes": 44733378,
+     "seconds": 2796
+    },
+    {
+     "file": "sayedsaid/a032.mp3",
+     "title": "سورة الأنبياء (1)",
+     "group": "المصحف المجود",
+     "bytes": 9346133,
+     "seconds": 779
+    },
+    {
+     "file": "sayedsaid/a033.mp3",
+     "title": "سورة البقرة (3)",
+     "group": "المصحف المجود",
+     "bytes": 39010263,
+     "seconds": 2438
+    },
+    {
+     "file": "sayedsaid/a034.mp3",
+     "title": "سورة التحريم (1)",
+     "group": "المصحف المجود",
+     "bytes": 20343893,
+     "seconds": 1695
+    },
+    {
+     "file": "sayedsaid/a035.mp3",
+     "title": "سورة التحريم (2)",
+     "group": "المصحف المجود",
+     "bytes": 18956163,
+     "seconds": 1185
+    },
+    {
+     "file": "sayedsaid/a036.mp3",
+     "title": "سورة التحريم (3)",
+     "group": "المصحف المجود",
+     "bytes": 24762871,
+     "seconds": 2064
+    },
+    {
+     "file": "sayedsaid/a037.mp3",
+     "title": "سورة الحج (1)",
+     "group": "المصحف المجود",
+     "bytes": 22346230,
+     "seconds": 1397
+    },
+    {
+     "file": "sayedsaid/a038.mp3",
+     "title": "سورة الحشر و قصار السور",
+     "group": "المصحف المجود",
+     "bytes": 27683151,
+     "seconds": 1730
+    },
+    {
+     "file": "sayedsaid/a039.mp3",
+     "title": "سورة الرعد",
+     "group": "المصحف المجود",
+     "bytes": 18050446,
+     "seconds": 1128
+    },
+    {
+     "file": "sayedsaid/a040.mp3",
+     "title": "سورة الزمر و النازعات",
+     "group": "المصحف المجود",
+     "bytes": 22903057,
+     "seconds": 1909
+    },
+    {
+     "file": "sayedsaid/a041.mp3",
+     "title": "سورة الزمر و قصار السور",
+     "group": "المصحف المجود",
+     "bytes": 21429124,
+     "seconds": 1786
+    },
+    {
+     "file": "sayedsaid/a042.mp3",
+     "title": "سورة القيامة (1)",
+     "group": "المصحف المجود",
+     "bytes": 16802420,
+     "seconds": 1050
+    },
+    {
+     "file": "sayedsaid/a043.mp3",
+     "title": "سورة النازعات",
+     "group": "المصحف المجود",
+     "bytes": 9006227,
+     "seconds": 563
+    },
+    {
+     "file": "sayedsaid/a044.mp3",
+     "title": "سورة النجم",
+     "group": "المصحف المجود",
+     "bytes": 39577852,
+     "seconds": 2474
+    },
+    {
+     "file": "sayedsaid/a045.mp3",
+     "title": "سورة النجم و القمر و الرحمن",
+     "group": "المصحف المجود",
+     "bytes": 87962478,
+     "seconds": 5498
+    },
+    {
+     "file": "sayedsaid/a046.mp3",
+     "title": "سورة النحل (1)",
+     "group": "المصحف المجود",
+     "bytes": 25570367,
+     "seconds": 1598
+    },
+    {
+     "file": "sayedsaid/a047.mp3",
+     "title": "سورة النحل (2)",
+     "group": "المصحف المجود",
+     "bytes": 42974816,
+     "seconds": 3581
+    },
+    {
+     "file": "sayedsaid/a048.mp3",
+     "title": "سورة النساء (1)",
+     "group": "المصحف المجود",
+     "bytes": 38650506,
+     "seconds": 3221
+    },
+    {
+     "file": "sayedsaid/a049.mp3",
+     "title": "سورة لقمان",
+     "group": "المصحف المجود",
+     "bytes": 18761500,
+     "seconds": 1563
+    },
+    {
+     "file": "sayedsaid/a050.mp3",
+     "title": "سورة يس و المزمل",
+     "group": "المصحف المجود",
+     "bytes": 29654665,
+     "seconds": 1853
+    },
+    {
+     "file": "sayedsaid/a051.mp3",
+     "title": "سورة يوسف و الفتح",
+     "group": "المصحف المجود",
+     "bytes": 51753838,
+     "seconds": 3235
+    },
+    {
+     "file": "sayedsaid/a052.mp3",
+     "title": "سورة الأنبياء (2)",
+     "group": "المصحف المجود",
+     "bytes": 11423808,
+     "seconds": 952
+    },
+    {
+     "file": "sayedsaid/a053.mp3",
+     "title": "سورة الحج (2)",
+     "group": "المصحف المجود",
+     "bytes": 6421567,
+     "seconds": 401
+    },
+    {
+     "file": "sayedsaid/a054.mp3",
+     "title": "سورة الحجرات",
+     "group": "المصحف المجود",
+     "bytes": 53250550,
+     "seconds": 3328
+    },
+    {
+     "file": "sayedsaid/a056.mp3",
+     "title": "سورة الزمر (2)",
+     "group": "المصحف المجود",
+     "bytes": 21595890,
+     "seconds": 1800
+    },
+    {
+     "file": "sayedsaid/a057.mp3",
+     "title": "سورة القمر",
+     "group": "المصحف المجود",
+     "bytes": 22958958,
+     "seconds": 1435
+    },
+    {
+     "file": "sayedsaid/a058.mp3",
+     "title": "سورة مريم (1)",
+     "group": "المصحف المجود",
+     "bytes": 48148523,
+     "seconds": 3009
+    },
+    {
+     "file": "sayedsaid/a059.mp3",
+     "title": "سورة يوسف (3)",
+     "group": "المصحف المجود",
+     "bytes": 40678026,
+     "seconds": 3390
+    },
+    {
+     "file": "sayedsaid/a062.mp3",
+     "title": "سورة الحاقة (2)",
+     "group": "المصحف المجود",
+     "bytes": 19368271,
+     "seconds": 1210
+    },
+    {
+     "file": "sayedsaid/a063.mp3",
+     "title": "سورة المزمل (1)",
+     "group": "المصحف المجود",
+     "bytes": 11169585,
+     "seconds": 931
+    },
+    {
+     "file": "sayedsaid/a064.mp3",
+     "title": "سورة النساء (2)",
+     "group": "المصحف المجود",
+     "bytes": 36795915,
+     "seconds": 2300
+    },
+    {
+     "file": "sayedsaid/a065.mp3",
+     "title": "سورة الأنعام",
+     "group": "المصحف المجود",
+     "bytes": 41740373,
+     "seconds": 3478
+    },
+    {
+     "file": "sayedsaid/a066.mp3",
+     "title": "ما تيسر من قصار السور",
+     "group": "المصحف المجود",
+     "bytes": 19832311,
+     "seconds": 1653
+    },
+    {
+     "file": "sayedsaid/a067.mp3",
+     "title": "سورة الكهف",
+     "group": "المصحف المجود",
+     "bytes": 52228640,
+     "seconds": 3264
+    },
+    {
+     "file": "sayedsaid/a068.mp3",
+     "title": "سورة المؤمنون (2)",
+     "group": "المصحف المجود",
+     "bytes": 21446364,
+     "seconds": 1340
+    },
+    {
+     "file": "sayedsaid/a069.mp3",
+     "title": "سورة المزمل (2)",
+     "group": "المصحف المجود",
+     "bytes": 11218799,
+     "seconds": 935
+    },
+    {
+     "file": "sayedsaid/a071.mp3",
+     "title": "سورة طه و الحج و المؤمنون",
+     "group": "المصحف المجود",
+     "bytes": 55475347,
+     "seconds": 3467
+    },
+    {
+     "file": "sayedsaid/a072.mp3",
+     "title": "سورة آل عمران (2)",
+     "group": "المصحف المجود",
+     "bytes": 43189229,
+     "seconds": 3599
+    },
+    {
+     "file": "sayedsaid/a073.mp3",
+     "title": "سورة ق (2)",
+     "group": "المصحف المجود",
+     "bytes": 9673082,
+     "seconds": 806
+    },
+    {
+     "file": "sayedsaid/a074.mp3",
+     "title": "ما تيسر من سورة الأنعام",
+     "group": "المصحف المجود",
+     "bytes": 16671286,
+     "seconds": 1389
+    },
+    {
+     "file": "sayedsaid/a075.mp3",
+     "title": "سورة النبأ",
+     "group": "المصحف المجود",
+     "bytes": 24125483,
+     "seconds": 1508
+    },
+    {
+     "file": "sayedsaid/a076.mp3",
+     "title": "سورة النبأ و النازعات",
+     "group": "المصحف المجود",
+     "bytes": 24236660,
+     "seconds": 1515
+    },
+    {
+     "file": "sayedsaid/a077.mp3",
+     "title": "سورة النحل و الإسراء",
+     "group": "المصحف المجود",
+     "bytes": 43940302,
+     "seconds": 3662
+    },
+    {
+     "file": "sayedsaid/a078.mp3",
+     "title": "سورة القصص (2)",
+     "group": "المصحف المجود",
+     "bytes": 51694906,
+     "seconds": 3231
+    },
+    {
+     "file": "sayedsaid/a079.mp3",
+     "title": "سورة مريم (2)",
+     "group": "المصحف المجود",
+     "bytes": 46358403,
+     "seconds": 2897
+    },
+    {
+     "file": "sayedsaid/a080.mp3",
+     "title": "ما تيسر من سورتي لقمان و النصر",
+     "group": "المصحف المجود",
+     "bytes": 9974013,
+     "seconds": 831
+    },
+    {
+     "file": "sayedsaid/a081.mp3",
+     "title": "سورة البقرة (4)",
+     "group": "المصحف المجود",
+     "bytes": 16927077,
+     "seconds": 1411
+    },
+    {
+     "file": "sayedsaid/a083.mp3",
+     "title": "سورة القيامة (2)",
+     "group": "المصحف المجود",
+     "bytes": 10092085,
+     "seconds": 631
+    },
+    {
+     "file": "sayedsaid/a085.mp3",
+     "title": "سورة المائدة (2)",
+     "group": "المصحف المجود",
+     "bytes": 42001493,
+     "seconds": 3500
+    },
+    {
+     "file": "sayedsaid/a086.mp3",
+     "title": "سورة الحج و المؤمنون و النازعات",
+     "group": "المصحف المجود",
+     "bytes": 34071657,
+     "seconds": 2129
+    },
+    {
+     "file": "sayedsaid/a087.mp3",
+     "title": "سورة البقرة و يوسف و القمر",
+     "group": "المصحف المجود",
+     "bytes": 50150129,
+     "seconds": 3134
+    },
+    {
+     "file": "sayedsaid/a088.mp3",
+     "title": "تلاوة نادرة سورة يوسف",
+     "group": "المصحف المجود",
+     "bytes": 34153787,
+     "seconds": 2846
+    },
+    {
+     "file": "sayedsaid/a089.mp3",
+     "title": "ما تيسر من سورة مريم",
+     "group": "المصحف المجود",
+     "bytes": 34340615,
+     "seconds": 2862
+    },
+    {
+     "file": "sayedsaid/a091.mp3",
+     "title": "سورة الحجرات و ق (2)",
+     "group": "المصحف المجود",
+     "bytes": 51596164,
+     "seconds": 4300
+    },
+    {
+     "file": "sayedsaid/a092.mp3",
+     "title": "سورة طه",
+     "group": "المصحف المجود",
+     "bytes": 27956078,
+     "seconds": 1747
+    },
+    {
+     "file": "sayedsaid/a094.mp3",
+     "title": "ما تيسر من سورة الرحمن",
+     "group": "المصحف المجود",
+     "bytes": 5335606,
+     "seconds": 445
+    },
+    {
+     "file": "sayedsaid/c005.mp3",
+     "title": "ما تيسر من سورة إبراهيم",
+     "group": "تسجيلات خارجية وحفلات",
+     "bytes": 24992121,
+     "seconds": 3124
+    },
+    {
+     "file": "sayedsaid/c007.mp3",
+     "title": "ما تيسر من سورة الإسراء",
+     "group": "تسجيلات خارجية وحفلات",
+     "bytes": 27569257,
+     "seconds": 3446
+    },
+    {
+     "file": "sayedsaid/c008.mp3",
+     "title": "ما تيسر من سورة البقرة",
+     "group": "تسجيلات خارجية وحفلات",
+     "bytes": 27503429,
+     "seconds": 3438
+    },
+    {
+     "file": "sayedsaid/c009.mp3",
+     "title": "ما تيسر من سورة الكهف والقدر",
+     "group": "تسجيلات خارجية وحفلات",
+     "bytes": 3878704,
+     "seconds": 485
+    },
+    {
+     "file": "sayedsaid/c010.mp3",
+     "title": "ما تيسر من سورة المائدة",
+     "group": "تسجيلات خارجية وحفلات",
+     "bytes": 28402041,
+     "seconds": 3550
+    },
+    {
+     "file": "sayedsaid/c014.mp3",
+     "title": "ما تيسر من سورة يوسف",
+     "group": "تسجيلات خارجية وحفلات",
+     "bytes": 27337499,
+     "seconds": 3417
+    }
+   ]
   }
  ]
 }
